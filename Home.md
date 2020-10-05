@@ -1,0 +1,1 @@
+A video walkthrough of the [code](https://github.com/cococfg/CG_Project1_Scripting1/blob/main/CG_Project_Scripting1) and a demonstration of it running successfully can be found [here.](https://drive.google.com/file/d/1JPYro6_tC7WqPPC9QMEz5G33aDVGsCO9/view?usp=sharing)
